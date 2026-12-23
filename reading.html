@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ملخص القراءة</title>
+<meta name="description" content="ملخص شرح للغة العربية، أولى ثانوي.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@600;700;800&display=swap" rel="stylesheet">
+<style>:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#15111d);--ink:light-dark(#17131f,#f4f0fa);--mut:light-dark(#5d566b,#b9b0c9);
+--card:light-dark(#ffffff,#211b2d);--line:light-dark(#e7e2ee,#342b44);--soft:light-dark(#f6f3fa,#1b1625);
+--sun:#ffd23f;--sunink:#17131f;--hot:#ff4d6d;--teal:#0fa89c;--ok:#13a36b;--bad:#e5484d;--warn:#e89a0c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.85 "IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,.brand{font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif;line-height:1.25}
+h1{font-size:clamp(30px,5vw,50px);margin:0 0 10px}
+h2{font-size:clamp(22px,3vw,30px);margin:28px 0 12px}
+h3{font-size:20px;margin:26px 0 10px}
+a{color:inherit}
+button,select,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;border-radius:14px;padding:10px 18px;min-height:44px;background:var(--soft);color:var(--ink);font-weight:600;transition:transform .12s}
+button:hover{transform:translateY(-1px)}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.btn{background:var(--ink);color:var(--bg)}
+.btn.sun{background:var(--sun);color:var(--sunink)}
+.btn.hot{background:var(--hot);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+.top{position:sticky;top:0;z-index:20;background:var(--sun);color:var(--sunink)}
+.top .wrap{display:flex;align-items:center;gap:12px;min-height:62px;flex-wrap:wrap}
+.top .brand{font-weight:800;font-size:18px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top button{background:var(--sunink);color:var(--sun);padding:8px 14px}
+.top .pill{background:rgba(0,0,0,.08);border-radius:99px;padding:4px 12px;font-size:14px;font-weight:600}
+.hero{background:var(--sun);color:var(--sunink);padding:26px 0 40px;border-bottom:4px solid var(--sunink)}
+.hero p{max-width:640px;font-size:18px;margin:0 0 18px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.ring{--p:0;width:96px;height:96px;border-radius:50%;background:conic-gradient(var(--hot) calc(var(--p)*1%),rgba(0,0,0,.12) 0);display:grid;place-items:center;flex:none}
+.ring b{width:74px;height:74px;border-radius:50%;background:var(--sun);display:grid;place-items:center;font:800 20px "Readex Pro"}
+.heroGrid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+section.unit{padding:10px 0 20px}
+.unitHead{display:flex;align-items:center;gap:10px;margin-top:26px}
+.unitHead span{background:var(--hot);color:#fff;border-radius:10px;padding:2px 10px;font-weight:700;font-size:14px}
+.chName{color:var(--mut);font-weight:700;margin:14px 0 8px}
+.lessons{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.ls{display:flex;gap:14px;align-items:flex-start;text-align:start;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:16px;width:100%;font-weight:400}
+.ls:hover{border-color:var(--ink)}
+.ls .n{flex:none;width:46px;height:46px;border-radius:14px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:800 18px "Readex Pro"}
+.ls.done .n{background:var(--ok);color:#fff}
+.ls b{display:block;font-size:17px;line-height:1.45}
+.ls small{color:var(--mut);display:block;line-height:1.5;margin-top:4px}
+.ls em{font-style:normal;font-size:13px;font-weight:700;color:var(--ok)}
+.search{width:100%;max-width:420px;border:2px solid var(--sunink);border-radius:14px;padding:10px 14px;background:#fff;color:#17131f;font-size:16px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0;position:sticky;top:62px;background:var(--bg);z-index:10;border-bottom:1px solid var(--line)}
+.chips a{flex:none;text-decoration:none;border:2px solid var(--line);border-radius:99px;padding:6px 14px;font-weight:600;font-size:14px}
+.chips a:hover{border-color:var(--hot)}
+.lessonHead{background:var(--ink);color:var(--bg);padding:26px 0 30px}
+.lessonHead .k{color:var(--sun);font-weight:700}
+.lessonHead q{display:block;margin-top:12px;font-size:17px;opacity:.9;border-inline-start:4px solid var(--hot);padding-inline-start:12px}
+.def{background:var(--soft);border-inline-start:5px solid var(--sun);border-radius:12px;padding:12px 16px}
+.ex{background:color-mix(in srgb,var(--teal) 12%,transparent);border-radius:12px;padding:10px 14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin:12px 0}
+.card{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:14px}
+.card p{margin:6px 0 0;font-size:15.5px}
+.card b{color:var(--hot)}
+.flow{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.flow span{background:var(--soft);border-radius:12px;padding:6px 12px;font-weight:600;font-size:15px}
+.flow span:not(:last-child)::after{content:" ←";color:var(--hot)}
+.tblw{overflow-x:auto;margin:12px 0}
+table.cmp{width:100%;border-collapse:collapse;font-size:15.5px;min-width:520px}
+table.cmp th{background:var(--ink);color:var(--bg);padding:10px;text-align:start}
+table.cmp td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
+table.cmp tr:nth-child(even) td{background:var(--soft)}
+ol.nums li{margin:4px 0}
+.tips{display:grid;gap:10px}
+.tip{display:flex;gap:12px;background:color-mix(in srgb,var(--sun) 22%,var(--card));border-radius:16px;padding:12px 14px}
+.tip i{flex:none;font-style:normal;font-weight:800;background:var(--sun);color:var(--sunink);border-radius:10px;width:34px;height:34px;display:grid;place-items:center}
+.solved{border:2px solid var(--line);border-radius:16px;padding:14px;margin:10px 0}
+.solved .ans{display:none;margin-top:10px;padding-top:10px;border-top:2px dashed var(--line)}
+.solved.open .ans{display:block}
+.q{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:16px;margin:14px 0}
+.q .qt{font-weight:600;margin-bottom:10px}
+.q .meta{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+.tag{font-size:12.5px;font-weight:700;border-radius:99px;padding:2px 10px;background:var(--soft);color:var(--mut)}
+.tag.f{background:#ffe9a8;color:#6b4e00}.tag.t{background:#c9f2ea;color:#05534b}.tag.h{background:#ffd3dc;color:#7a0f27}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:8px}
+.opt{display:flex;gap:10px;align-items:center;text-align:start;background:var(--soft);border:2px solid transparent;border-radius:14px;padding:10px 12px;font-weight:500;width:100%}
+.opt .l{flex:none;width:28px;height:28px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-weight:800;font-size:14px}
+.opt.sel{border-color:var(--ink)}
+.opt.sel .l{background:var(--ink);color:var(--bg)}
+.opt.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,var(--card))}
+.opt.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 13%,var(--card))}
+.opt[disabled]{cursor:default;transform:none}
+.fb{margin-top:10px;border-radius:12px;padding:10px 12px;font-size:15px;display:none}
+.fb.show{display:block}
+.fb.ok{background:color-mix(in srgb,var(--ok) 14%,transparent)}
+.fb.no{background:color-mix(in srgb,var(--bad) 12%,transparent)}
+textarea{width:100%;min-height:110px;border:2px solid var(--line);border-radius:14px;padding:10px 12px;background:var(--soft);font-size:16px;line-height:1.7;resize:vertical}
+.model{display:none;margin-top:10px;border-radius:12px;padding:12px;background:color-mix(in srgb,var(--teal) 13%,transparent)}
+.model.show{display:block}
+.rub{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.rub button{padding:6px 14px;min-height:38px}
+.rub button.on{background:var(--ink);color:var(--bg)}
+.keys{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.keys span{font-size:13px;border-radius:99px;padding:2px 10px;background:var(--soft)}
+.keys span.hit{background:color-mix(in srgb,var(--ok) 22%,transparent)}
+.bar{position:sticky;bottom:0;z-index:15;background:var(--ink);color:var(--bg);border-radius:18px 18px 0 0;padding:10px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.bar .timer{font:800 20px "Readex Pro";color:var(--sun)}
+.bar .prog{flex:1;min-width:120px;height:8px;border-radius:9px;background:rgba(255,255,255,.18);overflow:hidden}
+.bar .prog i{display:block;height:100%;background:var(--sun);width:0}
+.bar button{background:var(--sun);color:var(--sunink)}
+.panel{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:18px;margin:16px 0}
+.report .big{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.report .score{font:800 clamp(40px,8vw,64px)/1 "Readex Pro"}
+.report .grade{display:inline-block;background:var(--sun);color:var(--sunink);border-radius:12px;padding:4px 14px;font-weight:800}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin:14px 0}
+.stat{background:var(--soft);border-radius:14px;padding:10px 12px}
+.stat b{display:block;font:800 24px "Readex Pro"}
+.stat span{font-size:13.5px;color:var(--mut)}
+.hb{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 4.5em;gap:10px;align-items:center;margin:6px 0;font-size:15px}
+.hb .tr{height:14px;background:var(--soft);border-radius:9px;overflow:hidden}
+.hb .tr i{display:block;height:100%;border-radius:9px}
+.rec{border-inline-start:5px solid var(--hot);background:var(--soft);border-radius:12px;padding:10px 14px;margin:8px 0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.mode{background:var(--card);border:3px solid var(--sunink);border-radius:22px;padding:18px;text-align:start;display:flex;flex-direction:column;gap:6px;font-weight:400;color:var(--ink)}
+.mode b{font:800 20px "Readex Pro"}
+.mode span{color:var(--mut)}
+.mode.alt{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.mode.alt span{color:color-mix(in srgb,var(--bg) 75%,transparent)}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:8px}
+.pick label{display:flex;gap:10px;align-items:center;background:var(--soft);border-radius:12px;padding:8px 12px;cursor:pointer;border:2px solid transparent;line-height:1.4}
+.pick label:has(input:checked){border-color:var(--ink)}
+.pick input{width:20px;height:20px;flex:none;accent-color:#ff4d6d}
+.field{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button.on{background:var(--ink);color:var(--bg)}
+input[type=range]{accent-color:#ff4d6d;width:min(100%,280px)}
+.muted{color:var(--mut)}
+.nav2{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:30px 0}
+.sq svg{width:100%;max-width:560px;height:auto;display:block;margin:10px auto}
+.tree{display:grid;gap:6px;margin:10px 0}.tree div{background:var(--soft);border-radius:10px;padding:6px 12px;font-weight:600}
+.syl{display:grid;gap:4px;max-width:520px;margin:12px 0}
+.syl div{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--soft);border-radius:10px;padding:8px 12px}
+.syl .res{border-top:3px solid var(--ink);background:color-mix(in srgb,var(--sun) 35%,var(--card))}
+.syl em{font-style:normal;color:var(--mut);font-size:14px}
+footer{padding:30px 0 60px;color:var(--mut);font-size:14px}
+.hide{display:none!important}
+.toast{position:fixed;bottom:18px;inset-inline-start:18px;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;z-index:50}
+@media(max-width:600px){.hb{grid-template-columns:minmax(0,7em) minmax(0,1fr) 3.8em}.heroGrid{grid-template-columns:1fr}.top .brand{font-size:16px}.top .pill{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.voc{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:8px;margin:10px 0}
+.vw{display:block;text-align:start;border:2px solid var(--line);background:var(--card);padding:8px 14px;line-height:1.6}
+.vw b{display:block}.vw span{display:block;font-weight:500;font-size:14.5px;color:var(--mut);visibility:hidden}
+.vw.open{border-color:var(--teal);background:color-mix(in srgb,var(--teal) 10%,var(--card))}.vw.open span{visibility:visible;color:var(--ink)}
+.poem{display:grid;gap:8px;margin:12px 0}
+.bt{border:2px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
+.vr{display:grid;grid-template-columns:34px minmax(0,1fr) minmax(0,1fr);gap:4px 14px;align-items:center;width:100%;border-radius:0;background:transparent;text-align:center;font-size:18.5px;line-height:1.9;font-weight:600}
+.vr:hover{transform:none;background:var(--soft)}
+.vr i{font-style:normal;width:30px;height:30px;border-radius:10px;background:var(--sun);color:var(--sunink);display:grid;place-items:center;font-size:14px;font-weight:800}
+.vs{display:none;padding:10px 16px;border-top:2px dashed var(--line);background:var(--soft)}.bt.open .vs{display:block}.bt.open{border-color:var(--teal)}
+ol.tl{list-style:none;margin:12px 0;padding:0;counter-reset:t}
+ol.tl li{counter-increment:t;position:relative;padding:0 48px 18px 0;margin:0}
+ol.tl li::before{content:counter(t);position:absolute;inset-inline-start:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--hot);color:#fff;display:grid;place-items:center;font:800 14px "Readex Pro",sans-serif;z-index:1}
+ol.tl li:not(:last-child)::after{content:"";position:absolute;inset-inline-start:15px;top:30px;bottom:-2px;width:2px;background:var(--line)}
+.tree2{border:2px solid var(--ink);border-radius:18px;padding:16px;margin:16px 0;background:color-mix(in srgb,var(--sun) 14%,var(--card))}
+.tree2 .tt{font-weight:800;margin-bottom:6px}.tree2 .tq{margin:6px 0 10px;font-weight:600}
+.tree2 .ta{display:flex;flex-wrap:wrap;gap:8px}.tree2 .ta button{background:var(--ink);color:var(--bg)}
+.tree2 .tr1{background:color-mix(in srgb,var(--ok) 16%,var(--card));border-radius:12px;padding:10px 14px;font-weight:600;margin-bottom:10px}
+.tree2 .path{color:var(--mut);font-size:14px}
+.txt{background:var(--soft);border-radius:14px;padding:12px 16px;margin:0 0 12px;font-weight:500;line-height:2}
+.txt p{margin:0 0 6px}.txt p:last-child{margin:0}
+.vr2 p{display:grid;grid-template-columns:1fr 1fr;gap:2px 16px;text-align:center;font-weight:600}
+.quran{background:color-mix(in srgb,var(--teal) 9%,var(--card));border-radius:16px;padding:16px 18px;font-size:20px;line-height:2.3;text-align:center}
+.quran small{font-size:14px;color:var(--mut);white-space:nowrap}
+h4{font-size:17px;margin:16px 0 6px}
+.submitBox{border:3px solid var(--ink);border-radius:22px;padding:18px;margin:20px 0 26px;text-align:center}
+.submitBox .row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:12px}
+.leftLinks{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:8px}
+.leftLinks a{background:var(--soft);border-radius:10px;padding:4px 12px;font-weight:700;text-decoration:none}
+.exams{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.exams .panel{margin:0;display:flex;flex-direction:column;gap:8px}.exams .panel .btn{align-self:flex-start;margin-top:auto}
+.exams h3{margin:0}.exams p{margin:0}
+@media(max-width:600px){.voc{grid-template-columns:1fr 1fr}.vr{grid-template-columns:30px minmax(0,1fr);font-size:16.5px}.vr i{grid-row:span 2}.vr2 p{grid-template-columns:1fr}table.cmp{min-width:0;font-size:14.5px}table.cmp th,table.cmp td{padding:8px 7px}.quran{font-size:18px}.txt{padding:10px 12px}.hero h1{font-size:28px}.wrap{padding:0 14px}}
+
+.grp{margin:34px 0 -8px;font-size:18px;color:var(--mut);font-weight:700}
+.hero .k{font-weight:800;letter-spacing:.3px;opacity:.75}
+.ring{flex-direction:column}.ring b{flex-direction:column;line-height:1.1;font-size:22px;text-align:center}.ring b small{font-size:11px;font-weight:600;opacity:.75;display:block;margin-top:2px}
+.chips{z-index:5}
+.sl{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:20px;margin:22px 0;scroll-margin-top:130px}
+.sl.ok{border-color:var(--ok)}
+.slHead{display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap}
+.slHead h2{margin:0;font-size:clamp(20px,2.6vw,26px)}
+.slHead small{color:var(--mut)}
+.slHead>div{flex:1;min-width:200px}
+.slHead .n{flex:none;width:48px;height:48px;border-radius:15px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:800 20px "Readex Pro",sans-serif}
+.sl.ok .slHead .n{background:var(--ok);color:#fff}
+.done{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14.5px;background:var(--soft);border-radius:12px;padding:8px 12px;cursor:pointer;min-height:44px}
+.done input{width:20px;height:20px;accent-color:var(--ok)}
+.zt{margin:16px 0 6px;background:var(--ink);color:var(--bg);border-radius:16px;padding:14px 18px;position:relative}
+.zt b{display:inline-block;background:var(--sun);color:var(--sunink);border-radius:8px;padding:0 10px;font-size:14px;margin-bottom:6px}
+.zt p{margin:0;font-weight:600}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 10px;border-bottom:2px solid var(--line);padding-bottom:10px}
+.tabs button{background:var(--soft);font-weight:700;padding:8px 16px}
+.tabs button.on{background:var(--hot);color:#fff}
+.pane{display:none}.pane.on{display:block}
+ul.pts{margin:0;padding-inline-start:22px}ul.pts li{margin:8px 0}
+ul.pts li::marker{color:var(--hot)}
+.mis{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.mc{border:2px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.mc span{display:block;font-size:12.5px;font-weight:800;margin-bottom:4px}
+.mc .w span{color:var(--bad)}.mc .r span{color:var(--ok)}
+.mc .w{text-decoration:none}
+.mc .r{display:none;background:color-mix(in srgb,var(--ok) 12%,transparent);border-radius:12px;padding:10px 12px}
+.mc.open .r{display:block}
+.mc .rv{align-self:flex-start;background:var(--soft);font-weight:700;padding:6px 14px;min-height:38px}
+.quick{display:none;margin-top:12px}
+body.qmode .full{display:none}body.qmode .quick{display:block}
+body.qmode .mc .r{display:block}body.qmode .mc .rv{display:none}
+.modeNote:empty{display:none}
+footer.wrap{color:var(--mut);font-size:14px;padding-block:20px 40px}
+@media print{.top,.chips,.seg,.done,#print,#reset,.tabs,.rv,.ring{display:none!important}.pane{display:block!important}.mc .r{display:block!important}.sl{break-inside:avoid-page;border-color:#ccc}.hero{border:0;padding:0}body.qmode .full{display:block}}
+</style></head><body>
+<header class="top"><div class="wrap"><button id="backBtn" class="hide">رجوع</button><span class="brand" id="topTitle">ملخص</span><span class="pill">أولى ثانوي، الترم الأول</span></div></header>
+<main id="app"></main>
+<script>
+const LESSONS=[{"n":1,"id":"l1","t":"حاتم الطائي: الكرم له عنوان","s":"قراءة: مكارم الأخلاق وحاتم الطائي","hook":"لو كان للكرم صفحة موثقة، لكان صاحبها حاتم.","body":"<p class=\"def\"><b>الفكرة الرئيسة:</b> حاتم الطائي نموذج عربي جمع مكارم أخلاق أقرها الإسلام، ومن يقتدِ به يرتقِ بنفسه وبمجتمعه.</p>\n<h3>بطاقة تعارف</h3>\n<p>شاعر جاهلي من أهل نجد، فارس جواد من قبيلة طيئ، كان رئيسًا مطاعًا في قومه. تزوج ماوية بنت حجر الغسانية، والنوار بنت ثُرملة البحترية. له ديوان واحد في الشعر، ويكنى أبا سفانة وأبا عدي.</p>\n<h3>سبع صفات، ولكل صفة دليل</h3><table class=\"cmp\"><tr><th>الصفة</th><th>الدليل من الموضوع</th></tr><tr><td>الكرم</td><td>يعطي السائل وغير السائل، ويأمر غلامه أن يوقد نارًا في بقاع الأرض ليهتدي إليها السائر ليلًا</td></tr><tr><td>الصفح والحلم</td><td>يغفر زلات قومه استبقاءً لودهم، وإذا صكّت سمعه كلمة قبيحة أعارها أذنًا صماء</td></tr><tr><td>العفة</td><td>يغض بصره حياءً من جاراته وحفاظًا على شرفهن</td></tr><tr><td>الصدق والوفاء</td><td>إذا حدّث صدق، وإذا وعد أوفى</td></tr><tr><td>حب السلام</td><td>اعتزل حرب الفساد التي سقط فيها خيرة قومه</td></tr><tr><td>التواضع</td><td>مرموق المكانة، ولا يرى نفسه فوق الناس</td></tr><tr><td>الإنسانية</td><td>قدّم للقريب والبعيد ما يحفظ حياته ويسد رمقه</td></tr></table>\n<h3>موقف زوجتيه من كرمه</h3><p>هجرته ماوية، وأكثرت نوار من لومه، ورأت أن أهله أحق بماله. فقال لها: <b>«مهلًا يا نوار، إن المال الذي أبقيه سيأخذه غيري إذا مت، ولن يبقى لي سوى سوء الثناء»</b>.</p>\n<h3>بيتان يختصران شخصيته</h3><div class=\"poem\"><div class=\"bt\"><button class=\"vr\" aria-expanded=\"false\"><i>1</i><span>أَوْقِدْ فإنَّ اللَّيلَ لَيلٌ قَرُّ</span><span>والرِّيحَ يا مُوقِدُ رِيحٌ صِرُّ</span></button><div class=\"vs\">يطلب من غلامه إيقاد النار لأن الليل شديد البرد والريح شديدة.</div></div><div class=\"bt\"><button class=\"vr\" aria-expanded=\"false\"><i>2</i><span>عسى يَرى نارَكَ مَنْ يَمُرُّ</span><span>إنْ جَلَبَتْ ضَيفًا فأنتَ حُرُّ</span></button><div class=\"vs\">يتمنى أن يراها عابر، ويعد غلامه بالحرية إن جاءت النار بضيف.</div></div></div><h3>المعجم: اضغط على الكلمة لتعرف معناها</h3><div class=\"voc\"><button class=\"vw\" aria-expanded=\"false\"><b>القِرى</b><span>ما يُقدَّم إلى الضيف</span></button><button class=\"vw\" aria-expanded=\"false\"><b>أطناب</b><span>حبال تُشد بها الخيام، والمفرد: طُنُب</span></button><button class=\"vw\" aria-expanded=\"false\"><b>كَلَب الشتاء</b><span>حِدّته</span></button><button class=\"vw\" aria-expanded=\"false\"><b>الطوى</b><span>الجوع</span></button><button class=\"vw\" aria-expanded=\"false\"><b>عادية</b><span>ضرر</span></button><button class=\"vw\" aria-expanded=\"false\"><b>زلات</b><span>هفوات وسقطات</span></button><button class=\"vw\" aria-expanded=\"false\"><b>تعامى</b><span>أظهر أنه أعمى وليس به عمى</span></button><button class=\"vw\" aria-expanded=\"false\"><b>صكّت سمعه</b><span>عنّفته بصوت حاد</span></button><button class=\"vw\" aria-expanded=\"false\"><b>يعزف عن</b><span>ينصرف عن</span></button><button class=\"vw\" aria-expanded=\"false\"><b>عَذْل</b><span>لوم ومعاتبة</span></button></div>","tips":["سؤال «استنتج الصفة» حله في الفعل: أعطى ← كرم، غفر ← صفح، غض البصر ← عفة، اعتزل الحرب ← حب السلام.","«أعارها أذنًا صماء» معناها أنه <b>تجاهل</b> الإساءة وهو سامع لها. عكسها «أعارها أذنًا واعية» أي أصغى باهتمام.","ميّز الحقيقة من الرأي من الادعاء: الحقيقة ثابتة يمكن التحقق منها، والرأي وجهة نظر، والادعاء زعم بلا دليل، مثل: «مجتمع الجاهلية خلا من القيم».","حجة حاتم أمام نوار عقلية: المال زائل، والثناء باقٍ."],"mis":[["تفسير «كلب الشتاء» بالحيوان.","الكَلَب هنا الحِدّة والشدة، والمعنى تحدده الجملة كلها."],["القول إن زوجتي حاتم وافقتاه على الإنفاق.","ماوية هجرته، ونوار أكثرت من لومه."],["الخلط بين الطوى والمسغبة.","الطوى الجوع نفسه، والمسغبة المجاعة مع التعب."]],"z":"حاتم قاوم جوع بيئته بالكرم، وقاوم حروبها بالسلام، وقاوم الإساءة بالصفح.","p":["حاتم من طيئ في نجد، ويكنى أبا سفانة وأبا عدي.","صفاته: الكرم، الصفح، العفة، الصدق، الوفاء، حب السلام، التواضع.","ماوية هجرته، ونوار لامته، ورده: المال يذهب والثناء يبقى.","بيئته صحراوية قاحلة، كثيرة الحروب والقحط، وهذا يرفع قيمة كرمه.","رسالة الكاتب: أن يقتدي الشباب بهذه الشمائل."],"g":"الوحدة الأولى: قيم عربية"},{"n":10,"id":"l10","t":"من القبيلة إلى الأمة","s":"قراءة: قيم اجتماعية (د. شوقي ضيف)","hook":"مجتمع كان يعيش على الثأر، كيف أصبح أمة واحدة؟","body":"<p class=\"def\"><b>الفكرة الرئيسة:</b> أرسى الإسلام قواعد اجتماعية نقلت العرب من عصبية القبيلة إلى رابطة الأمة، وكفل حقوق الأفراد جميعًا.</p>\n<p><b>الكاتب:</b> د. شوقي ضيف، أديب وعالم لغوي، والرئيس الأسبق لمجمع اللغة العربية المصري، والنص من كتابه «العصر الإسلامي».</p><table class=\"cmp\"><tr><th>وجه المقارنة</th><th>القبيلة في الجاهلية</th><th>الأمة في الإسلام</th></tr><tr><td>الرابطة</td><td>النسب والعصبية</td><td>الدين والتعاون على الخير</td></tr><tr><td>الثأر</td><td>القبيلة كلها تهب للأخذ به، فيجر ثأرًا جديدًا</td><td>انتقل إلى الدولة، وأصبح عقابًا بالمثل، وعلى القبيلة أن تقدم القاتل لأولي الأمر</td></tr><tr><td>السلطان</td><td>سلطان القبيلة</td><td>سلطان إلهي يعلو على السلطان القبلي</td></tr><tr><td>الناس</td><td>فوارق شرف وسيادة</td><td>متساوون في الصلاة والمناسك والحقوق والواجبات</td></tr></table>\n<h3>أربع قواعد كبرى</h3><div class=\"cards\"><div class=\"card\"><b>علاقة الغني بالفقير</b><p>تنظيم الصالح العام، ومراعاة حق الفقير</p></div><div class=\"card\"><b>المعاملات</b><p>الميراث والتجارة والزراعة والصناعة، وللعامل أجر يتقاضاه جزاء عمله، ولا استغلال في الكيل والميزان</p></div><div class=\"card\"><b>حقوق المرأة</b><p>رد إليها حقوقها وجعلها كفئًا للرجل، لها ما له من الحقوق، ولها حق السعي في الأرض والعمل والتجارة، ونظّم الزواج على المودة والرحمة، وشاركت في الأحداث السياسية في الصدر الأول</p></div><div class=\"card\"><b>حقوق الإنسان وحرية العقيدة</b><p>﴿لَا إِكْرَاهَ فِي الدِّينِ﴾: لا يُكره الناس على الدخول في الإسلام، وحرية غير المسلمين مكفولة</p></div></div>\n<h3>أدلة الكاتب من القرآن</h3><ul class=\"pts\"><li>﴿إِنَّ هَٰذِهِ أُمَّتُكُمْ أُمَّةً وَاحِدَةً وَأَنَا رَبُّكُمْ فَاعْبُدُونِ﴾: وحدة الأمة.</li><li>﴿كُنْتُمْ خَيْرَ أُمَّةٍ أُخْرِجَتْ لِلنَّاسِ﴾: فضل هذه الأمة، والآية تعلله بالأمر بالمعروف والنهي عن المنكر والإيمان بالله.</li><li>﴿وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً﴾: تنظيم الزواج.</li><li>﴿وَلَهُنَّ مِثْلُ الَّذِي عَلَيْهِنَّ بِالْمَعْرُوفِ﴾: حقوق المرأة.</li><li>﴿لِّلرِّجَالِ نَصِيبٌ مِّمَّا اكْتَسَبُوا وَلِلنِّسَاءِ نَصِيبٌ مِّمَّا اكْتَسَبْنَ﴾: حق العمل والسعي.</li><li>﴿لَا إِكْرَاهَ فِي الدِّينِ﴾: التسامح وحرية العقيدة.</li></ul><h3>المعجم: اضغط على الكلمة لتعرف معناها</h3><div class=\"voc\"><button class=\"vw\" aria-expanded=\"false\"><b>متنابذة</b><span>متنازعة</span></button><button class=\"vw\" aria-expanded=\"false\"><b>يُرسي</b><span>يُثبّت</span></button><button class=\"vw\" aria-expanded=\"false\"><b>عُني</b><span>اهتم</span></button><button class=\"vw\" aria-expanded=\"false\"><b>مهضومة الحقوق</b><span>مظلومة</span></button><button class=\"vw\" aria-expanded=\"false\"><b>كفل</b><span>ضمن</span></button><button class=\"vw\" aria-expanded=\"false\"><b>يُكرَه</b><span>يُجبَر</span></button><button class=\"vw\" aria-expanded=\"false\"><b>الرابطة</b><span>العلاقة التي تجمع</span></button><button class=\"vw\" aria-expanded=\"false\"><b>كفء</b><span>مساوٍ ومماثل</span></button></div>","tips":["الكاتب يستخدم نوعين من الأدلة: <b>نقلية</b> (آيات) و<b>عقلية</b> (شرح ومقارنة). ميّز بينهما.","سؤال «لماذا كان الثأر سلسلة لا تنتهي؟» جوابه: كل ثأر يجر ثأرًا جديدًا.","فرّق بين فكرة رئيسة (قواعد الإسلام الاجتماعية) وفكرة فرعية (حقوق المرأة)."],"mis":[["القول إن الإسلام ترك الثأر كما كان.","نقل حق العقاب إلى الدولة، وألزم القبيلة بتقديم القاتل."],["تفسير «عُني بتنظيم العلاقات» بالمعاناة.","عُني بمعنى اهتم."],["قصر حرية العقيدة على أتباع الإسلام.","الكاتب يؤكد أنها لكل من عاشوا في ظلاله، مسلمين وغير مسلمين."]],"z":"في القبيلة: انصر قريبك. في الأمة: انصر الحق، والعقاب للقانون.","p":["الكاتب شوقي ضيف، من كتاب «العصر الإسلامي».","التحول الأكبر: قبيلة ثم أمة.","الثأر انتقل من القبيلة إلى الدولة.","للمرأة حقوقها في العمل والسعي والمعاملة بالمعروف.","حرية العقيدة مكفولة للجميع."],"g":"الوحدة الثانية: التسامح والسلام"},{"n":19,"id":"l19","t":"الصغير السريع يهزم الكبير البطيء","s":"قراءة: تكنولوجيا المعلومات (د. نبيل علي)","hook":"ملحمة جديدة، والبطل فيها ليس الأضخم، بل الأسرع.","body":"<p class=\"def\"><b>الفكرة الرئيسة:</b> النجاح في عصر المعلومات للصغير السريع، وعلينا أن نثق في الشباب ونتجه إلى صناعة البرمجيات بدل موقف «انتظر لترى».</p>\n<p><b>الكاتب:</b> د. نبيل علي، ولد عام 1938، درس هندسة الطيران، والنص من كتابه «الثقافة العربية وعصر المعلومات».</p><table class=\"cmp\"><tr><th>الصغير السريع</th><th>الكبير البطيء</th></tr><tr><td>مرونة وسرعة حركة</td><td>يعوقه ثقل تنظيماته</td></tr><tr><td>أفكار متجددة</td><td>تصلب أفكاره</td></tr><tr><td>يقبل التغيير الثوري</td><td>إدارته تفضل التطور المتدرج</td></tr></table>\n<h3>الصغير يعني أيضًا صغر السن</h3><p>وراء كثير من الاختراعات شباب: مخترعو <b>الدوائر المتكاملة</b>، وأسلوب <b>البرمجة الجدولية</b>، و<b>قنطرة جيفرسون</b> للتوصيلية الكهربية الفائقة. والتحدي هو إيجاد تنظيمات وقيادات شابة.</p>\n<h3>لماذا لا ننتظر؟</h3><p>مرحلة المعلومات تختلف عن سوابقها، فمن يكتفِ بموقف «انتظر لترى» يفُته الركب.</p>\n<h3>الاقتراح والخطر</h3><table class=\"cmp\"><tr><th>المجال</th><th>رأي الكاتب</th></tr><tr><td>العتاد والاتصالات</td><td>صناعة محتكرة يصعب اللحاق بها بمواردنا المحدودة</td></tr><tr><td>البرمجيات</td><td>نركز عليها، لأنها تعتمد على العقول</td></tr><tr><td>خطر احتكار البرمجيات</td><td>يصبح إعلامنا وتعليمنا وإبداعنا وتراثنا ولغتنا تحت رحمة عولمة البرمجيات</td></tr></table><h3>المعجم: اضغط على الكلمة لتعرف معناها</h3><div class=\"voc\"><button class=\"vw\" aria-expanded=\"false\"><b>ملحمة</b><span>حرب شديدة، والجمع ملاحم</span></button><button class=\"vw\" aria-expanded=\"false\"><b>تصلّب</b><span>جمود</span></button><button class=\"vw\" aria-expanded=\"false\"><b>ثوري</b><span>يرغب في التغيير، والمراد هنا التغيير الجذري السريع</span></button><button class=\"vw\" aria-expanded=\"false\"><b>الركين</b><span>الثابت</span></button><button class=\"vw\" aria-expanded=\"false\"><b>يعوق</b><span>يمنع ويؤخر</span></button><button class=\"vw\" aria-expanded=\"false\"><b>المتدرج</b><span>الذي يتم خطوة خطوة</span></button><button class=\"vw\" aria-expanded=\"false\"><b>محتكرة</b><span>ينفرد بها قلة</span></button><button class=\"vw\" aria-expanded=\"false\"><b>العتاد</b><span>الأجهزة والمكونات المادية</span></button></div>","tips":["«ثوري» في السياق ليست عن السياسة، بل عن التغيير السريع الجذري.","عند سؤال «ما الحل؟» ابدأ باقتراح الكاتب: البرمجيات والقيادات الشابة.","اربط السبب بالنتيجة: احتكار البرمجيات ← ضياع خصوصية اللغة والتراث."],"mis":[["فهم أن الكاتب يدعو إلى صناعة الأجهزة أولًا.","يدعو إلى التركيز على البرمجيات لمحدودية الموارد."],["قصر «الصغير» على حجم المؤسسة.","يقصد به أيضًا صغر السن."],["عدّ «انتظر لترى» نصيحة من الكاتب.","هو موقف يرفضه."]],"z":"في عصر المعلومات: السرعة قبل الحجم، والعقل قبل الآلة.","p":["الكاتب د. نبيل علي، من كتاب «الثقافة العربية وعصر المعلومات».","الصغير يعني الحجم والسن.","التحدي: تنظيمات وقيادات شابة.","الاقتراح: التركيز على البرمجيات.","الخطر: عولمة البرمجيات تهدد اللغة والتراث."],"g":"الوحدة الثالثة: العلم والأخلاق"},{"n":41,"id":"l41","t":"قطعة لأول مرة؟ لا مشكلة","s":"مهارة: القراءة المتحررة","hook":"القطعة جديدة عليك، لكن الأسئلة أصدقاء قدامى.","body":"<p class=\"def\"><b>القراءة المتحررة:</b> قطعة من خارج الكتاب تُختبر فيها مهارة الفهم لا الحفظ. الإجابة كلها داخل القطعة.</p><div class=\"flow\"><span>نظرة سريعة على الأسئلة</span><span>اقرأ القطعة قراءة كاملة</span><span>ضع خطًّا تحت الكلمة المفتاح</span><span>ارجع إلى السطر قبل أن تجيب</span><span>استبعد الخيار المطلق أو البعيد</span></div><table class=\"cmp\"><tr><th>نوع السؤال</th><th>ماذا يريد؟</th><th>طريقتك</th></tr><tr><td>معنى كلمة</td><td>المعنى <b>في السياق</b></td><td>ضع الخيار مكان الكلمة، واقرأ الجملة كاملة</td></tr><tr><td>الفكرة الرئيسة</td><td>ما تدور حوله الجمل كلها</td><td>اسأل: لو حذفت هذه الفكرة هل تنهار القطعة؟</td></tr><tr><td>علاقة جملة بأخرى</td><td>تعليل، نتيجة، تفصيل، تضاد، توكيد</td><td>ابحث عن الرابط: لأن، فـ، أما، بل، أي</td></tr><tr><td>استنتاج</td><td>معنى غير مكتوب صراحة، وعليه دليل</td><td>قل: عرفت ذلك من قوله كذا</td></tr><tr><td>غرض الكاتب</td><td>لماذا كتب؟</td><td>إقناع، نصح، نقد، وصف، تسلية هادفة</td></tr></table>\n<h3>قطعة للتطبيق (1)</h3><div class=\"txt\"><p>يظن كثير منا أن أثمن ما يملكه الإنسان ماله، والحق أن انتباهه أثمن؛ فالمال إذا ضاع عاد، أما الساعة التي تبددها الشاشات فلا تعود. وليست المشكلة في الهاتف نفسه، فهو أداة نافعة، وإنما في يد لا تعرف متى تضعه.</p><p>والطالب الذي يقطع مذاكرته كل دقائق ليقرأ رسالة كمن يشعل نارًا ثم يصب عليها الماء، ثم يتعجب من البرد. فإذا أردت أن تنجز في ساعة ما ينجزه غيرك في ثلاث، فاحرس انتباهك كما تحرس مالك.</p></div><h3>قطعة للتطبيق (2)</h3><div class=\"txt\"><p>وقف الشيخ سالم أمام نخلته العجوز، ومسح جذعها كأنه يصافح صديقًا قديمًا. قال له حفيده: لماذا لا نقطعها يا جدي وقد قلّ ثمرها؟ ابتسم الشيخ وقال: هذه زرعها رجل لم يأكل منها تمرة واحدة، مات قبل أن تثمر، وأكلنا نحن وأكل الجيران أربعين عامًا.</p><p>صمت الحفيد، ثم عاد بعد ساعة وفي يده فسيلة صغيرة. سأله الجد: ماذا تصنع؟ قال: أزرع لمن لا أعرفه.</p></div>\n<p class=\"ex\"><b>تحليل سريع:</b> القطعة الأولى مقال إقناعي فكرته حماية الانتباه، ودليلها المقارنة بين المال والوقت. والثانية قصة قصيرة فكرتها العطاء للأجيال القادمة، وذروتها سلوك الحفيد.</p>","tips":["لا تجب من معلوماتك العامة، بل من القطعة.","الخيارات التي فيها «دائمًا، أبدًا، فقط، كل» تحتاج إلى حذر.","طول الإجابة ليس دليلًا: لا تخترها لأنها الأطول، ولا تستبعدها لأنها الأطول. الحَكَم هو السطر في القطعة.","إن تشابه خياران فاسأل: أيهما أدق لا أيهما صحيح.","العنوان الجيد يغطي القطعة كلها، ولا يختص بفقرة منها."],"mis":[["اختيار المعنى المعجمي المشهور للكلمة.","المعنى السياقي هو المطلوب: «يد لا تعرف متى تضعه» تعني الشخص المستخدم."],["نقل جملة من القطعة إجابةً عن سؤال «بأسلوبك».","أعد الصياغة بكلماتك."],["بدء الحل قبل قراءة القطعة كاملة.","النهاية كثيرًا ما تغير معنى البداية."]],"z":"الإجابة في القطعة، ودليلها كلمة تضع تحتها خطًّا.","p":["اقرأ القطعة كاملة قبل الحل.","المعنى من السياق.","الاستنتاج يحتاج إلى دليل.","العنوان يغطي كل القطعة.","احذر الخيارات المطلقة."],"g":"القراءة المتحررة"}];
+const US={"title":"القراءة","intro":"ثلاثة موضوعات من كتابك، ومعها طريقة التعامل مع أي قطعة تراها لأول مرة.","big":["حاتم: كرم وصفح وعفة وحب للسلام، ولكل صفة موقف يثبتها.","شوقي ضيف: من القبيلة إلى الأمة، ومن الثأر إلى القانون.","نبيل علي: السرعة قبل الحجم، والبرمجيات قبل الأجهزة.","اعرف الكاتب وكتابه: شوقي ضيف «العصر الإسلامي»، ونبيل علي «الثقافة العربية وعصر المعلومات».","في القطعة المتحررة: كل إجابة لها دليل تضع تحته خطًّا."],"cmps":[{"t":"الموضوعات الثلاثة جنبًا إلى جنب","h":["","مكارم الأخلاق وحاتم","قيم اجتماعية","تكنولوجيا المعلومات"],"r":[["الفكرة الكبرى","فرد يقتدى به","مجتمع يحكمه القانون","عالم تقوده السرعة والعقل"],["نقطة التحول","يرد الإساءة بالصفح","الثأر حق الدولة لا القبيلة","الصغير السريع يقضي على الكبير البطيء"],["ما يحذر منه","البخل وسوء الثناء","العصبية القبلية","عولمة البرمجيات وضياع التراث"],["درس لحياتك","المال يذهب والثناء يبقى","انصر الحق لا القريب","بادر ولا تنتظر"]]},{"t":"نوع السؤال يحدد طريقة الحل","h":["السؤال","ماذا تفعل؟"],"r":[["معنى الكلمة","ضع كل خيار مكانها في الجملة"],["استنتج","ابحث عن الكلمة الدالة"],["علل","اربط النتيجة بسببها من الفقرة"],["العنوان الأنسب","اختر ما يغطي القطعة كلها"],["حقيقة أم رأي","هل يمكن التحقق منها؟"]]}],"br":1};
+const TREES={"kana":{"t":"تامة ولا ناقصة؟ جرّب على جملتك","s":"a","n":{"a":{"q":"هل الفعل واحد من الثلاثة: ليس، فتئ، زال؟","o":[["نعم","r1"],["لا","b"]]},"b":{"q":"احذف ما بعد المرفوع: هل يبقى المعنى كاملًا؟","o":[["نعم، المعنى تم","r2"],["لا، ما زلت أنتظر خبرًا","r3"]]},"r1":{"r":"ناقصة دائمًا: لها اسم مرفوع وخبر منصوب."},"r2":{"r":"تامة: المرفوع بعدها يُعرب فاعلًا، ولا خبر لها."},"r3":{"r":"ناقصة: المرفوع اسمها، والمنصوب خبرها."}}},"kada":{"t":"ناسخ ولا فعل عادي؟ جرّب على جملتك","s":"a","n":{"a":{"q":"هل جاء بعد الفعل ومرفوعه فعل مضارع هو الخبر؟","o":[["نعم","b"],["لا، جاء اسم أو جار ومجرور","r1"]]},"b":{"q":"ما معنى الفعل؟","o":[["قرب الوقوع","r2"],["رجاء الوقوع","r3"],["بدء الوقوع","r4"]]},"r1":{"r":"فعل تام: يرفع فاعلًا وقد ينصب مفعولًا به، مثل: أخذ الولدُ النقودَ."},"r2":{"r":"مقاربة: كاد وكرب يقل اقتران خبرهما بأنْ، وأوشك يكثر."},"r3":{"r":"رجاء: عسى يكثر اقتران خبرها بأنْ، وحرى واخلولق يجب."},"r4":{"r":"شروع: أخذ، شرع، طفق، بدأ، جعل، أنشأ؛ يمتنع اقتران الخبر بأنْ."}}},"amal":{"t":"المشتق يعمل ولا لا يعمل؟","s":"a","n":{"a":{"q":"هل المشتق فيه «أل»؟","o":[["نعم","r1"],["لا","b"]]},"b":{"q":"هل يدل على الحال أو الاستقبال (لا الماضي)؟","o":[["نعم","c"],["لا، يدل على الماضي","r2"]]},"c":{"q":"هل سبقه نفي أو استفهام أو مبتدأ أو موصوف؟","o":[["نعم","r3"],["لا","r4"]]},"r1":{"r":"يعمل مطلقًا، في الماضي والحال والاستقبال، دون شروط."},"r2":{"r":"لا يعمل: فقد شرط الزمن."},"r3":{"r":"يعمل: تحقق الشرطان معًا (الزمن والاعتماد)."},"r4":{"r":"لا يعمل: فقد شرط الاعتماد."}}},"isti":{"t":"مكنية ولا تصريحية؟ اسأل نفسك سؤالًا واحدًا","s":"a","n":{"a":{"q":"هل طرفا التشبيه (المشبه والمشبه به) مذكوران معًا؟","o":[["نعم","r1"],["لا، حُذف أحدهما","b"]]},"b":{"q":"أيهما المحذوف؟","o":[["المشبه به، وبقي شيء من صفاته","r2"],["المشبه، والمشبه به مصرح به","r3"]]},"r1":{"r":"ليست استعارة، هذا تشبيه."},"r2":{"r":"استعارة مكنية: ذُكر المشبه، ورُمز للمشبه به بشيء من لوازمه."},"r3":{"r":"استعارة تصريحية: صُرّح بلفظ المشبه به."}}}};
+
+/* ===== عناصر تفاعلية داخل الشرح ===== */
+function treeInit(box) {
+  const T0 = TREES[box.dataset.tree]; let cur = T0.s, path = [];
+  const paint = () => { const n = T0.n[cur];
+    box.innerHTML = `<div class="tt">${T0.t}</div>${path.length ? `<div class="path">${path.join(" ← ")}</div>` : ""}` + (n.r ? `<div class="tr1">${n.r}</div><div class="ta"><button data-re>جرّب جملة أخرى</button></div>` : `<div class="tq">${n.q}</div><div class="ta">${n.o.map((o, i) => `<button data-o="${i}">${o[0]}</button>`).join("")}</div>`); };
+  box.onclick = e => { const b = e.target.closest("button"); if (!b) return; e.stopPropagation(); if (b.dataset.re != null) { cur = T0.s; path = []; } else { const o = T0.n[cur].o[+b.dataset.o]; path.push(o[0]); cur = o[1]; } paint(); };
+  paint();
+}
+function widgets(root) {
+  root.querySelectorAll(".tree2").forEach(treeInit);
+  root.querySelectorAll(".vw,.vr").forEach(b => b.addEventListener("click", () => { const box = b.classList.contains("vr") ? b.parentNode : b; const on = box.classList.toggle("open"); b.setAttribute("aria-expanded", on); }));
+}
+const tw = s => s.replace(/<table/g, '<div class="tblw"><table').replace(/<\/table>/g, "</table></div>");
+const UK="br_q";
+{
+const app = document.getElementById("app"), KEY = "arabic_sum_" + UK;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const st = {get: () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }, set: v => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) {} }};
+const mist = m => `<div class="mis">${m.map(([w, r]) => `<div class="mc"><div class="w"><span>ناس كتير بتقع هنا</span>${w}</div><button class="rv">ورّيني الصح</button><div class="r"><span>الصواب</span>${r}</div></div>`).join("")}</div>`;
+const noun = US.story ? "فصل" : "درس";
+const num = l => US.story ? l.n - 24 : US.br ? LESSONS.indexOf(l) + 1 : l.n;
+const cmps = US.cmps || [{...US.cmp, t: "جدول آخر نظرة"}];
+const lessonHTML = l => `<section class="sl" id="${l.id}">
+  <div class="slHead"><span class="n">${num(l)}</span><div><h2>${esc(l.t)}</h2><small>${esc(l.s)}</small></div>
+    <label class="done"><input type="checkbox" data-done="${l.id}"> راجعته</label></div>
+  <div class="zt"><b>الزيتونة</b><p>${l.z}</p></div>
+  <div class="full"><div class="tabs">${[["p", "أهم النقاط"], ["b", "الشرح"], ["t", "حيل الحل"], ["m", "أخطاء شائعة"]].map(([k, t], i) => `<button data-t="${k}" class="${i ? "" : "on"}">${t}</button>`).join("")}</div>
+    <div class="pane on" data-p="p"><ul class="pts">${l.p.map(x => `<li>${x}</li>`).join("")}</ul></div>
+    <div class="pane" data-p="b">${tw(l.body)}</div>
+    <div class="pane" data-p="t"><div class="tips">${l.tips.map((t, i) => `<div class="tip"><i>${i + 1}</i><div>${t}</div></div>`).join("")}</div></div>
+    <div class="pane" data-p="m">${mist(l.mis)}</div></div>
+  <div class="quick">${mist(l.mis)}</div></section>`;
+function render() {
+  document.getElementById("topTitle").textContent = US.title;
+  app.innerHTML = `<div class="hero"><div class="wrap heroGrid"><div><h1>${esc(US.title)}</h1><p>${esc(US.intro)}</p>
+      <div class="seg" id="mode"><button data-m="full">الملخص كامل</button><button data-m="quick">ليلة الامتحان</button></div></div><div class="ring" id="ring"><b></b></div></div></div>
+    <nav class="chips"><div class="wrap" style="display:flex;gap:8px">${LESSONS.map(l => `<a href="#${l.id}">${num(l)}. ${esc(l.t)}</a>`).join("")}<a href="#unitEnd">الخلاصة</a></div></nav>
+    <div class="wrap"><p class="muted modeNote" id="modeNote"></p>${LESSONS.map((l, i) => (l.g && l.g !== LESSONS[i - 1]?.g ? `<h2 class="grp">${esc(l.g)}</h2>` : "") + lessonHTML(l)).join("")}
+      <section class="sl" id="unitEnd"><h2 style="margin-top:0">لو معاك خمس دقايق بس</h2><div class="tips">${US.big.map((t, i) => `<div class="tip"><i>${i + 1}</i><div>${t}</div></div>`).join("")}</div>
+      ${cmps.map(c => `<h3>${c.t}</h3>` + tw(`<table class="cmp"><tr>${c.h.map(h => `<th>${h}</th>`).join("")}</tr>${c.r.map(r => `<tr>${r.map(x => `<td>${x}</td>`).join("")}</tr>`).join("")}</table>`)).join("")}
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px"><button class="btn sun" id="print">طباعة الملخص</button><button class="btn ghost" id="reset">ابدأ المراجعة من جديد</button></div></section></div>
+    <footer class="wrap">مبني على كتاب الوزارة للصف الأول الثانوي${US.story ? "، قصة «أبو الفوارس عنترة بن شداد»" : ""}. علامات المراجعة محفوظة على هذا الجهاز.</footer>`;
+  const s = st.get();
+  app.querySelectorAll("[data-done]").forEach(c => { c.checked = !!s[c.dataset.done]; c.closest(".sl").classList.toggle("ok", c.checked); });
+  widgets(app); ring(); setMode(s.mode || "full");
+}
+function ring() { const s = st.get(), d = LESSONS.filter(l => s[l.id]).length, r = document.getElementById("ring"); r.style.background = `conic-gradient(var(--hot) ${d / LESSONS.length * 100}%,rgba(0,0,0,.12) 0)`; r.querySelector("b").innerHTML = `${d}/${LESSONS.length}<small>${noun}</small>`; }
+function setMode(m) { document.body.classList.toggle("qmode", m === "quick"); document.querySelectorAll("#mode button").forEach(b => b.classList.toggle("on", b.dataset.m === m)); document.getElementById("modeNote").textContent = m === "quick" ? "الزيتونة والأخطاء الشائعة فقط لكل " + noun + "." : ""; const s = st.get(); s.mode = m; st.set(s); }
+app.addEventListener("click", e => {
+  const t = e.target.closest("[data-t]"); if (t) { const sec = t.closest(".sl"); sec.querySelectorAll("[data-t]").forEach(b => b.classList.toggle("on", b === t)); sec.querySelectorAll(".pane").forEach(p => p.classList.toggle("on", p.dataset.p === t.dataset.t)); return; }
+  const rv = e.target.closest(".rv"); if (rv) { const c = rv.closest(".mc"); c.classList.toggle("open"); rv.textContent = c.classList.contains("open") ? "إخفاء" : "ورّيني الصح"; return; }
+  const m = e.target.closest("[data-m]"); if (m) return setMode(m.dataset.m);
+  if (e.target.id === "print") { app.querySelectorAll(".mc,.vw,.bt").forEach(c => c.classList.add("open")); window.print(); }
+  if (e.target.id === "reset") { const s = st.get(); LESSONS.forEach(l => delete s[l.id]); st.set(s); render(); }
+});
+app.addEventListener("change", e => { const c = e.target.closest("[data-done]"); if (!c) return; const s = st.get(); s[c.dataset.done] = c.checked; st.set(s); c.closest(".sl").classList.toggle("ok", c.checked); ring(); });
+render();
+}
+
+</script>
+<section style="max-width:900px;margin:24px auto;padding:20px;line-height:2"><h2>توسيع ومصححات القراءة</h2><p><b>ثوري:</b> يميل إلى التغيير الجذري السريع، لا مجرد «يرغب في التغيير». صفات حاتم تُعدّ من النص لا من الحفظ: الكرم، الصفح والحلم، العفة، الصدق، الوفاء، حب السلام، التواضع، الإنسانية؛ ولكل صفة دليل فعلي.</p><p>في موضوع الصغير والكبير: مثال <b>بيل جيتس</b> يوضح أن صغر السن والمرونة قد يهزمان ضخامة التنظيمات، ونسبة <b>43%</b> الواردة في الدرس تُستخدم دليلًا عدديًا لا فكرة رئيسة. وفي درس الأمة: آية ﴿كُنْتُمْ خَيْرَ أُمَّةٍ أُخْرِجَتْ لِلنَّاسِ﴾ تربط الخيرية بالأمر بالمعروف والنهي عن المنكر والإيمان، ورباط الزواج مثال على أن الروابط المعنوية والشرعية أقوى من مجرد القرب المادي.</p><p><b>طريقة الحل:</b> حدّد نوع السؤال (معنى/علاقة/استنتاج/رأي)، ارجع إلى الجملة نفسها، واستبعد ما لم يقله النص.</p></section></body></html>
